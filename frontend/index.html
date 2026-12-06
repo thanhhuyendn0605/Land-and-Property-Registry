@@ -3,20 +3,11 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
-
-    <meta
-        name="description"
-        content="Blockchain-based Land and Property Registry System"
-    >
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
     <title>Land & Property Registry</title>
 
-    <!-- Main stylesheet -->
     <link rel="stylesheet" href="./style.css">
 
     <!-- Ethers.js v6 -->
@@ -31,126 +22,118 @@
         defer>
     </script>
 
-    <!-- Main application -->
+    <!-- Existing Blockchain application -->
     <script src="./app.js" defer></script>
 </head>
 
 <body>
 
-    <div class="app-shell">
+<div class="app-shell">
 
-        <!-- =====================================
-             SIDEBAR
-        ====================================== -->
+    <!-- =====================================
+         SIDEBAR
+    ====================================== -->
 
-        <aside class="sidebar">
+    <aside class="sidebar">
 
-            <!-- Brand -->
-            <div class="sidebar-brand">
+        <div class="sidebar-brand">
 
-                <div class="brand-logo">
-                    <i data-lucide="landmark"></i>
-                </div>
-
-                <div class="brand-text">
-                    <h2>Land Registry</h2>
-                    <p>Blockchain System</p>
-                </div>
-
+            <div class="brand-logo">
+                <i data-lucide="landmark"></i>
             </div>
 
-            <div class="sidebar-section-title">
-                NAVIGATION
+            <div class="brand-text">
+                <h2>Land Registry</h2>
+                <p>Blockchain System</p>
             </div>
 
-            <!-- Navigation -->
-            <nav
-                class="sidebar-nav"
-                aria-label="Main navigation"
-            >
+            <div class="brand-mark">
+                <i data-lucide="panel-left"></i>
+            </div>
 
-                <button
-                    type="button"
+        </div>
+
+        <div class="sidebar-section-title">
+            NAVIGATION
+        </div>
+
+        <nav class="sidebar-nav"
+             aria-label="Main navigation">
+
+            <button type="button"
                     class="nav-link active"
                     data-page="dashboard"
-                    aria-current="page"
-                >
-                    <span class="nav-icon">
-                        <i data-lucide="layout-dashboard"></i>
-                    </span>
+                    aria-current="page">
 
-                    <span>Dashboard</span>
-                </button>
+                <span class="nav-icon">
+                    <i data-lucide="layout-dashboard"></i>
+                </span>
 
-                <button
-                    type="button"
+                <span>Dashboard</span>
+            </button>
+
+            <button type="button"
                     class="nav-link"
-                    data-page="register"
-                >
-                    <span class="nav-icon">
-                        <i data-lucide="file-plus-2"></i>
-                    </span>
+                    data-page="register">
 
-                    <span>Land Registration</span>
-                </button>
+                <span class="nav-icon">
+                    <i data-lucide="file-plus-2"></i>
+                </span>
 
-                <button
-                    type="button"
+                <span>Land Registration</span>
+            </button>
+
+            <button type="button"
                     class="nav-link"
-                    data-page="search"
-                >
-                    <span class="nav-icon">
-                        <i data-lucide="search"></i>
-                    </span>
+                    data-page="search">
 
-                    <span>Land Search</span>
-                </button>
+                <span class="nav-icon">
+                    <i data-lucide="search"></i>
+                </span>
 
-                <button
-                    type="button"
+                <span>Land Search</span>
+            </button>
+
+            <button type="button"
                     class="nav-link"
-                    data-page="transfer"
-                >
-                    <span class="nav-icon">
-                        <i data-lucide="arrow-left-right"></i>
-                    </span>
+                    data-page="transfer">
 
-                    <span>Ownership Transfer</span>
-                </button>
+                <span class="nav-icon">
+                    <i data-lucide="arrow-left-right"></i>
+                </span>
 
-                <button
-                    type="button"
+                <span>Ownership Transfer</span>
+            </button>
+
+            <button type="button"
                     class="nav-link"
-                    data-page="approval"
-                >
-                    <span class="nav-icon">
-                        <i data-lucide="clipboard-check"></i>
-                    </span>
+                    data-page="approval">
 
-                    <span>Transfer Approval</span>
-                </button>
+                <span class="nav-icon">
+                    <i data-lucide="clipboard-check"></i>
+                </span>
 
-                <button
-                    type="button"
+                <span>Transfer Approval</span>
+            </button>
+
+            <button type="button"
                     class="nav-link"
-                    data-page="history"
-                >
-                    <span class="nav-icon">
-                        <i data-lucide="history"></i>
-                    </span>
+                    data-page="history">
 
-                    <span>Transaction History</span>
-                </button>
+                <span class="nav-icon">
+                    <i data-lucide="history"></i>
+                </span>
 
-            </nav>
+                <span>Transaction History</span>
+            </button>
 
-            <!-- Network information -->
+        </nav>
+
+        <div class="sidebar-footer">
+
             <div class="sidebar-network-card">
 
-                <div
-                    class="network-dot"
-                    aria-hidden="true"
-                ></div>
+                <span class="network-dot"></span>
 
                 <div>
                     <strong>Ganache Local</strong>
@@ -159,1001 +142,1039 @@
 
             </div>
 
-        </aside>
+        </div>
 
-        <!-- =====================================
-             MAIN WRAPPER
-        ====================================== -->
+    </aside>
 
-        <div class="main-wrapper">
 
-            <!-- =================================
-                 TOPBAR
-            ================================== -->
+    <!-- =====================================
+         MAIN WRAPPER
+    ====================================== -->
 
-            <header class="topbar">
+    <div class="main-wrapper">
 
-                <div class="topbar-left">
+        <!-- TOPBAR -->
 
-                    <!-- Updated by openPage() -->
-                    <h1 id="topbarTitle">
-                        Dashboard Overview
-                    </h1>
+        <header class="topbar">
+
+            <div class="topbar-left">
+
+                
+<div class="breadcrumb">
+
+    <button
+        type="button"
+        class="breadcrumb-home"
+        data-go="dashboard">
+        Registry
+    </button>
+
+    <i data-lucide="chevron-right"></i>
+
+    <span id="breadcrumbCurrent">
+        Dashboard
+    </span>
+
+</div>
+
+
+                <h1 id="topbarTitle">
+                    Dashboard Overview
+                </h1>
+
+                <p class="topbar-description">
+                    Blockchain-based land management
+                </p>
+
+            </div>
+
+            <div class="topbar-right">
+
+                <div class="wallet-meta">
+
+                    <span class="wallet-label">
+                        Connected Wallet
+                    </span>
+
+                    <span id="walletAddress">
+                        Wallet not connected
+                    </span>
+
+                </div>
+
+                <button
+                    type="button"
+                    id="connectWallet"
+                    class="primary-btn wallet-button">
+
+                    <i data-lucide="wallet"></i>
+                    <span>Connect MetaMask</span>
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content">
+
+            <!-- Application messages -->
+            <p id="status"
+               role="status"
+               aria-live="polite"></p>
+
+
+            <!-- =====================================
+                 DASHBOARD
+            ====================================== -->
+
+            <section id="dashboard"
+                     class="page active">
+
+                <!-- HERO BANNER -->
+
+                <div class="hero-banner">
+
+                    <div class="hero-overlay">
+
+                        <div class="hero-content">
+
+                            <span class="hero-badge">
+                                DIGITAL LAND MANAGEMENT
+                            </span>
+
+                            <h2>
+                                Land & Property Registry
+                            </h2>
+
+                            <p>
+                                Transparent • Secure • Decentralized
+                            </p>
+
+                            <div class="hero-actions">
+
+                                <button
+                                    type="button"
+                                    class="hero-btn hero-btn-primary"
+                                    data-go="search">
+
+                                    <i data-lucide="search"></i>
+                                    Search Land Records
+                                </button>
+
+                                <button
+                                    type="button"
+                                    class="hero-btn hero-btn-outline"
+                                    data-go="register">
+
+                                    <i data-lucide="file-plus-2"></i>
+                                    Register New Land
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- STATISTICS HEADING -->
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-eyebrow">
+                            REGISTRY OVERVIEW
+                        </span>
+
+                        <h2>At a glance</h2>
+                    </div>
 
                     <p>
-                        Blockchain-based land management
+                        Current records and network activity
                     </p>
 
                 </div>
 
-                <div class="topbar-right">
 
-                    <div class="wallet-meta">
+                <!-- KPI CARDS -->
 
-                        <span class="wallet-label">
-                            Connected Wallet
-                        </span>
+                <div class="stats-grid">
 
-                        <span id="walletAddress">
-                            Wallet not connected
-                        </span>
+                    <!-- Registered Lands -->
 
-                    </div>
+                    <article class="stat-card">
 
-                    <button
-                        id="connectWallet"
-                        type="button"
-                        class="primary-btn wallet-button"
-                    >
-                        <i data-lucide="wallet"></i>
-                        <span>Connect MetaMask</span>
-                    </button>
+                        <div class="stat-head">
 
-                </div>
+                            <span class="stat-icon">
+                                <i data-lucide="map"></i>
+                            </span>
 
-            </header>
-
-            <!-- =================================
-                 MAIN CONTENT
-            ================================== -->
-
-            <main class="main-content">
-
-                <!-- Application notifications -->
-                <p
-                    id="status"
-                    role="status"
-                    aria-live="polite"
-                ></p>
-
-                <!-- =============================
-                     DASHBOARD PAGE
-                ============================== -->
-
-                <section
-                    id="dashboard"
-                    class="page active"
-                >
-
-                    <!-- City banner -->
-                    <div class="hero-banner">
-
-                        <div class="hero-overlay">
-
-                            <div class="hero-content">
-
-                                <span class="hero-badge">
-                                    DIGITAL LAND MANAGEMENT
-                                </span>
-
-                                <h2>
-                                    Land & Property Registry
-                                </h2>
-
-                                <p>
-                                    Transparent • Secure • Decentralized
-                                </p>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Statistics -->
-                    <div class="stats-grid">
-
-                        <!-- Registered lands -->
-                        <article class="stat-card">
-
-                            <div class="stat-head">
-
-                                <span class="stat-icon">
-                                    <i data-lucide="map"></i>
-                                </span>
-
-                                <span class="stat-label">
-                                    Registered Lands
-                                </span>
-
-                            </div>
-
-                            <strong id="totalLands">—</strong>
-
-                            <small>
-                                Total registered land parcels
-                            </small>
-
-                        </article>
-
-                        <!-- Approved transfers -->
-                        <article class="stat-card">
-
-                            <div class="stat-head">
-
-                                <span class="stat-icon">
-                                    <i data-lucide="check-circle-2"></i>
-                                </span>
-
-                                <span class="stat-label">
-                                    Approved Transfers
-                                </span>
-
-                            </div>
-
-                            <strong id="totalApproved">—</strong>
-
-                            <small>
-                                Completed ownership transfers
-                            </small>
-
-                        </article>
-
-                        <!-- Pending requests -->
-                        <article class="stat-card">
-
-                            <div class="stat-head">
-
-                                <span class="stat-icon">
-                                    <i data-lucide="clock-3"></i>
-                                </span>
-
-                                <span class="stat-label">
-                                    Pending Requests
-                                </span>
-
-                            </div>
-
-                            <strong id="totalPending">—</strong>
-
-                            <small>
-                                Awaiting officer approval
-                            </small>
-
-                        </article>
-
-                        <!-- Current block -->
-                        <article class="stat-card">
-
-                            <div class="stat-head">
-
-                                <span class="stat-icon">
-                                    <i data-lucide="boxes"></i>
-                                </span>
-
-                                <span class="stat-label">
-                                    Current Block
-                                </span>
-
-                            </div>
-
-                            <strong id="currentBlock">—</strong>
-
-                            <small>
-                                Ganache blockchain height
-                            </small>
-
-                        </article>
-
-                    </div>
-
-                    <!-- Dashboard panels -->
-                    <div class="dashboard-grid">
-
-                        <!-- Blockchain Connection -->
-                        <article class="panel">
-
-                            <div class="panel-head">
-
-                                <div class="panel-title">
-
-                                    <i data-lucide="link-2"></i>
-
-                                    <h3>
-                                        Blockchain Connection
-                                    </h3>
-
-                                </div>
-
-                            </div>
-
-                            <div class="info-list">
-
-                                <div class="info-row">
-
-                                    <span>Network</span>
-
-                                    <strong>
-                                        Ganache Local
-                                    </strong>
-
-                                </div>
-
-                                <div class="info-row">
-
-                                    <span>Chain ID</span>
-
-                                    <strong>1337</strong>
-
-                                </div>
-
-                                <div class="info-row">
-
-                                    <span>Backend</span>
-
-                                    <strong>
-                                        Flask API / Web3.py
-                                    </strong>
-
-                                </div>
-
-                                <div class="info-row">
-
-                                    <span>
-                                        Connection Status
-                                    </span>
-
-                                    <strong
-                                        id="connectionStatus"
-                                        class="connection-value"
-                                    >
-                                        Not connected
-                                    </strong>
-
-                                </div>
-
-                                <div class="info-row">
-
-                                    <span>
-                                        Contract Address
-                                    </span>
-
-                                    <strong
-                                        id="contractAddress"
-                                        class="address-text"
-                                    >
-                                        Address unavailable
-                                    </strong>
-
-                                </div>
-
-                            </div>
-
-                        </article>
-
-                        <!-- Quick Actions -->
-                        <article class="panel">
-
-                            <div class="panel-head">
-
-                                <div class="panel-title">
-
-                                    <i data-lucide="zap"></i>
-
-                                    <h3>Quick Actions</h3>
-
-                                </div>
-
-                            </div>
-
-                            <div class="quick-actions">
-
-                                <button
-                                    type="button"
-                                    class="quick-action-btn"
-                                    data-go="register"
-                                >
-                                    <span>
-                                        <i data-lucide="file-plus-2"></i>
-                                        Register New Land
-                                    </span>
-
-                                    <i data-lucide="chevron-right"></i>
-                                </button>
-
-                                <button
-                                    type="button"
-                                    class="quick-action-btn"
-                                    data-go="search"
-                                >
-                                    <span>
-                                        <i data-lucide="search"></i>
-                                        Search Land Records
-                                    </span>
-
-                                    <i data-lucide="chevron-right"></i>
-                                </button>
-
-                                <button
-                                    type="button"
-                                    class="quick-action-btn"
-                                    data-go="transfer"
-                                >
-                                    <span>
-                                        <i data-lucide="arrow-left-right"></i>
-                                        Request Ownership Transfer
-                                    </span>
-
-                                    <i data-lucide="chevron-right"></i>
-                                </button>
-
-                                <button
-                                    type="button"
-                                    class="quick-action-btn"
-                                    data-go="approval"
-                                >
-                                    <span>
-                                        <i data-lucide="clipboard-check"></i>
-                                        Review Transfer Request
-                                    </span>
-
-                                    <i data-lucide="chevron-right"></i>
-                                </button>
-
-                                <button
-                                    type="button"
-                                    class="quick-action-btn"
-                                    data-go="history"
-                                >
-                                    <span>
-                                        <i data-lucide="history"></i>
-                                        View Ownership History
-                                    </span>
-
-                                    <i data-lucide="chevron-right"></i>
-                                </button>
-
-                            </div>
-
-                        </article>
-
-                    </div>
-
-                </section>
-
-                <!-- =============================
-                     LAND REGISTRATION PAGE
-                ============================== -->
-
-                <section
-                    id="register"
-                    class="page"
-                >
-
-                    <div class="page-header">
-
-                        <h2>Land Registration</h2>
-
-                        <p>
-                            Register a new land parcel on the blockchain
-                        </p>
-
-                    </div>
-
-                    <article class="panel form-panel">
-
-                        <div class="panel-head">
-
-                            <div class="panel-title">
-
-                                <i data-lucide="file-plus-2"></i>
-
-                                <h3>New Land Record</h3>
-
-                            </div>
-
-                        </div>
-
-                        <div class="form-grid two-col">
-
-                            <!-- Land ID -->
-                            <div class="form-group">
-
-                                <label for="landId">
-                                    Land ID
-                                </label>
-
-                                <input
-                                    id="landId"
-                                    type="text"
-                                    placeholder="e.g. LAND004"
-                                    autocomplete="off"
-                                >
-
-                            </div>
-
-                            <!-- Location -->
-                            <div class="form-group">
-
-                                <label for="location">
-                                    Location
-                                </label>
-
-                                <input
-                                    id="location"
-                                    type="text"
-                                    placeholder="e.g. Da Nang"
-                                >
-
-                            </div>
-
-                            <!-- Area -->
-                            <div class="form-group">
-
-                                <label for="area">
-                                    Area (m²)
-                                </label>
-
-                                <input
-                                    id="area"
-                                    type="number"
-                                    min="1"
-                                    step="1"
-                                    placeholder="Enter land area"
-                                >
-
-                            </div>
-
-                            <!-- Owner address -->
-                            <div class="form-group">
-
-                                <label for="owner">
-                                    Owner Wallet Address
-                                </label>
-
-                                <input
-                                    id="owner"
-                                    type="text"
-                                    placeholder="0x..."
-                                    autocomplete="off"
-                                    spellcheck="false"
-                                >
-
-                            </div>
-
-                        </div>
-
-                        <div class="form-footer">
-
-                            <p class="helper-text">
-                                Only an authorized officer
-                                can register land.
-                            </p>
-
-                            <button
-                                id="registerBtn"
-                                type="button"
-                                class="primary-btn"
-                            >
-                                <i data-lucide="file-plus-2"></i>
-                                <span>Register Land</span>
-                            </button>
-
-                        </div>
-
-                    </article>
-
-                </section>
-
-                <!-- =============================
-                     LAND SEARCH PAGE
-                ============================== -->
-
-                <section
-                    id="search"
-                    class="page"
-                >
-
-                    <div class="page-header">
-
-                        <h2>Land Search</h2>
-
-                        <p>
-                            Search and verify property ownership
-                            information on the blockchain.
-                        </p>
-
-                    </div>
-
-                    <article class="panel form-panel">
-
-                        <div class="panel-head">
-
-                            <div class="panel-title">
-
-                                <i data-lucide="search"></i>
-
-                                <h3>Search Land Records</h3>
-
-                            </div>
-
-                        </div>
-
-                        <!-- Search Form -->
-                        <div class="search-row">
-
-                            <div class="form-group flex-grow">
-
-                                <label for="searchId">
-                                    Land ID
-                                </label>
-
-                                <input
-                                    id="searchId"
-                                    type="text"
-                                    placeholder="e.g. LAND003"
-                                    autocomplete="off"
-                                >
-
-                            </div>
-
-                            <button
-                                id="searchBtn"
-                                type="button"
-                                class="primary-btn search-btn"
-                            >
-                                <i data-lucide="search"></i>
-                                <span>Search Land</span>
-                            </button>
-
-                        </div>
-
-                        <p class="search-helper">
-                            Enter a Land ID and press Enter
-                            or click Search Land.
-                        </p>
-
-                        <!-- Property Details Result -->
-                        <div class="result-block">
-
-                            <div class="result-heading">
-
-                                <i data-lucide="map-pinned"></i>
-
-                                <h3>Property Information</h3>
-
-                            </div>
-
-                            <div
-                                id="landResult"
-                                class="property-result"
-                                aria-live="polite"
-                            >
-
-                                <div class="property-empty">
-
-                                    <i data-lucide="search"></i>
-
-                                    <p>
-                                        No land selected.
-                                    </p>
-
-                                    <span>
-                                        Search by Land ID to view
-                                        property details.
-                                    </span>
-
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                    </article>
-
-                </section>
-
-                <!-- =============================
-                     OWNERSHIP TRANSFER PAGE
-                ============================== -->
-
-                <section
-                    id="transfer"
-                    class="page"
-                >
-
-                    <div class="page-header">
-
-                        <h2>Ownership Transfer</h2>
-
-                        <p>
-                            Request the transfer of land ownership
-                        </p>
-
-                    </div>
-
-                    <article class="panel form-panel">
-
-                        <div class="panel-head">
-
-                            <div class="panel-title">
-
-                                <i data-lucide="arrow-left-right"></i>
-
-                                <h3>
-                                    New Transfer Request
-                                </h3>
-
-                            </div>
-
-                        </div>
-
-                        <div class="form-grid two-col">
-
-                            <!-- Land ID -->
-                            <div class="form-group">
-
-                                <label for="transferId">
-                                    Land ID
-                                </label>
-
-                                <input
-                                    id="transferId"
-                                    type="text"
-                                    placeholder="e.g. LAND003"
-                                    autocomplete="off"
-                                >
-
-                            </div>
-
-                            <!-- New owner -->
-                            <div class="form-group">
-
-                                <label for="newOwner">
-                                    New Owner Wallet Address
-                                </label>
-
-                                <input
-                                    id="newOwner"
-                                    type="text"
-                                    placeholder="0x..."
-                                    autocomplete="off"
-                                    spellcheck="false"
-                                >
-
-                            </div>
-
-                        </div>
-
-                        <div class="form-footer">
-
-                            <p class="helper-text">
-                                Only the current owner can
-                                request a transfer.
-                            </p>
-
-                            <button
-                                id="requestBtn"
-                                type="button"
-                                class="primary-btn"
-                            >
-                                <i data-lucide="arrow-left-right"></i>
-
-                                <span>
-                                    Submit Transfer Request
-                                </span>
-                            </button>
-
-                        </div>
-
-                    </article>
-
-                </section>
-
-                <!-- =============================
-                     TRANSFER APPROVAL PAGE
-                ============================== -->
-
-                <section
-                    id="approval"
-                    class="page"
-                >
-
-                    <div class="page-header">
-
-                        <h2>Transfer Approval</h2>
-
-                        <p>
-                            Review and process pending
-                            ownership transfers
-                        </p>
-
-                    </div>
-
-                    <article
-                        class="panel form-panel approval-panel"
-                    >
-
-                        <div class="panel-head">
-
-                            <div class="panel-title">
-
-                                <i data-lucide="clipboard-check"></i>
-
-                                <h3>Officer Review</h3>
-
-                            </div>
-
-                            <span class="approval-role-tag">
-
-                                <i data-lucide="shield-check"></i>
-
-                                Officer Action
-
+                            <span class="stat-label">
+                                Registered Lands
                             </span>
 
                         </div>
 
-                        <!-- Information note -->
-                        <div class="approval-info">
+                        <strong id="totalLands">—</strong>
 
-                            <i data-lucide="info"></i>
+                        <small>
+                            Total registered land parcels
+                        </small>
 
-                            <p>
-                                Enter the Land ID of a pending
-                                transfer request. Approving or
-                                rejecting the request requires
-                                confirmation in MetaMask.
-                            </p>
+                    </article>
+
+
+                    <!-- Approved Transfers -->
+
+                    <article class="stat-card">
+
+                        <div class="stat-head">
+
+                            <span class="stat-icon">
+                                <i data-lucide="check-circle-2"></i>
+                            </span>
+
+                            <span class="stat-label">
+                                Approved Transfers
+                            </span>
 
                         </div>
 
-                        <!-- Land ID input -->
+                        <strong id="totalApproved">—</strong>
+
+                        <small>
+                            Completed ownership transfers
+                        </small>
+
+                    </article>
+
+
+                    <!-- Pending Requests -->
+
+                    <article class="stat-card">
+
+                        <div class="stat-head">
+
+                            <span class="stat-icon">
+                                <i data-lucide="clock-3"></i>
+                            </span>
+
+                            <span class="stat-label">
+                                Pending Requests
+                            </span>
+
+                        </div>
+
+                        <strong id="totalPending">—</strong>
+
+                        <small>
+                            Awaiting officer approval
+                        </small>
+
+                    </article>
+
+
+                    <!-- Current Block -->
+
+                    <article class="stat-card">
+
+                        <div class="stat-head">
+
+                            <span class="stat-icon">
+                                <i data-lucide="boxes"></i>
+                            </span>
+
+                            <span class="stat-label">
+                                Current Block
+                            </span>
+
+                        </div>
+
+                        <strong id="currentBlock">—</strong>
+
+                        <small>
+                            Ganache blockchain height
+                        </small>
+
+                    </article>
+
+                </div>
+
+
+                <!-- DASHBOARD MAIN PANELS -->
+
+                <div class="dashboard-grid">
+
+                    <!-- BLOCKCHAIN CONNECTION -->
+
+                    <article class="panel">
+
+                        <div class="panel-head">
+
+                            <div class="panel-title">
+                                <i data-lucide="link-2"></i>
+                                <h3>Blockchain Connection</h3>
+                            </div>
+
+                            <span class="panel-subtitle">
+                                System information
+                            </span>
+
+                        </div>
+
+                        <div class="info-list">
+
+                            <div class="info-row">
+                                <span>Network</span>
+                                <strong>Ganache Local</strong>
+                            </div>
+
+                            <div class="info-row">
+                                <span>Chain ID</span>
+                                <strong>1337</strong>
+                            </div>
+
+                            <div class="info-row">
+                                <span>Backend</span>
+                                <strong>Flask API / Web3.py</strong>
+                            </div>
+
+                            <div class="info-row">
+                                <span>Connection Status</span>
+
+                                <strong
+                                    id="connectionStatus"
+                                    class="connection-value">
+                                    Not connected
+                                </strong>
+                            </div>
+
+                            <div class="info-row">
+                                <span>Contract Address</span>
+
+                                <strong
+                                    id="contractAddress"
+                                    class="address-text">
+                                    Address unavailable
+                                </strong>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- QUICK ACTIONS -->
+
+                    <article class="panel">
+
+                        <div class="panel-head">
+
+                            <div class="panel-title">
+                                <i data-lucide="zap"></i>
+                                <h3>Quick Actions</h3>
+                            </div>
+
+                            <span class="panel-subtitle">
+                                Common tasks
+                            </span>
+
+                        </div>
+
+                        <div class="quick-actions">
+
+                            <button
+                                type="button"
+                                class="quick-action-btn"
+                                data-go="register">
+
+                                <span class="quick-action-main">
+
+                                    <span class="quick-icon">
+                                        <i data-lucide="file-plus-2"></i>
+                                    </span>
+
+                                    <span class="quick-text">
+                                        <strong>Register New Land</strong>
+                                        <small>Register a land parcel</small>
+                                    </span>
+
+                                </span>
+
+                                <i data-lucide="chevron-right"></i>
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="quick-action-btn"
+                                data-go="search">
+
+                                <span class="quick-action-main">
+
+                                    <span class="quick-icon">
+                                        <i data-lucide="search"></i>
+                                    </span>
+
+                                    <span class="quick-text">
+                                        <strong>Search Land Records</strong>
+                                        <small>Find land information</small>
+                                    </span>
+
+                                </span>
+
+                                <i data-lucide="chevron-right"></i>
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="quick-action-btn"
+                                data-go="transfer">
+
+                                <span class="quick-action-main">
+
+                                    <span class="quick-icon">
+                                        <i data-lucide="arrow-left-right"></i>
+                                    </span>
+
+                                    <span class="quick-text">
+                                        <strong>
+                                            Request Ownership Transfer
+                                        </strong>
+                                        <small>
+                                            Start an ownership transfer
+                                        </small>
+                                    </span>
+
+                                </span>
+
+                                <i data-lucide="chevron-right"></i>
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="quick-action-btn"
+                                data-go="approval">
+
+                                <span class="quick-action-main">
+
+                                    <span class="quick-icon">
+                                        <i data-lucide="clipboard-check"></i>
+                                    </span>
+
+                                    <span class="quick-text">
+                                        <strong>
+                                            Review Transfer Request
+                                        </strong>
+                                        <small>
+                                            Approve or reject a request
+                                        </small>
+                                    </span>
+
+                                </span>
+
+                                <i data-lucide="chevron-right"></i>
+                            </button>
+
+
+                            <button
+                                type="button"
+                                class="quick-action-btn"
+                                data-go="history">
+
+                                <span class="quick-action-main">
+
+                                    <span class="quick-icon">
+                                        <i data-lucide="history"></i>
+                                    </span>
+
+                                    <span class="quick-text">
+                                        <strong>
+                                            View Ownership History
+                                        </strong>
+                                        <small>
+                                            Follow ownership changes
+                                        </small>
+                                    </span>
+
+                                </span>
+
+                                <i data-lucide="chevron-right"></i>
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- =====================================
+                 LAND REGISTRATION
+            ====================================== -->
+
+            <section id="register" class="page">
+
+                <div class="page-header">
+                    <span class="section-eyebrow">
+                        LAND MANAGEMENT
+                    </span>
+
+                    <h2>Land Registration</h2>
+
+                    <p>
+                        Register a new land parcel on the blockchain
+                    </p>
+                </div>
+
+                <article class="panel form-panel">
+
+                    <div class="panel-head">
+
+                        <div class="panel-title">
+                            <i data-lucide="file-plus-2"></i>
+                            <h3>New Land Record</h3>
+                        </div>
+
+                    </div>
+
+                    <div class="form-grid two-col">
+
                         <div class="form-group">
 
-                            <label for="approveId">
+                            <label for="landId">
                                 Land ID
                             </label>
 
                             <input
-                                id="approveId"
+                                id="landId"
+                                type="text"
+                                placeholder="e.g. LAND004"
+                                autocomplete="off">
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="location">
+                                Location
+                            </label>
+
+                            <input
+                                id="location"
+                                type="text"
+                                placeholder="e.g. Da Nang">
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="area">
+                                Area (m²)
+                            </label>
+
+                            <input
+                                id="area"
+                                type="number"
+                                min="1"
+                                step="1"
+                                placeholder="Enter land area">
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="owner">
+                                Owner Wallet Address
+                            </label>
+
+                            <input
+                                id="owner"
+                                type="text"
+                                placeholder="0x..."
+                                autocomplete="off"
+                                spellcheck="false">
+                        </div>
+
+                    </div>
+
+                    <div class="form-footer">
+
+                        <p class="helper-text">
+                            Only an authorized officer can register land.
+                        </p>
+
+                        <button
+                            id="registerBtn"
+                            type="button"
+                            class="primary-btn">
+
+                            <i data-lucide="file-plus-2"></i>
+                            <span>Register Land</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+
+            <!-- =====================================
+                 LAND SEARCH
+            ====================================== -->
+
+            <section id="search" class="page">
+
+                <div class="page-header">
+
+                    <span class="section-eyebrow">
+                        PROPERTY VERIFICATION
+                    </span>
+
+                    <h2>Land Search</h2>
+
+                    <p>
+                        Search and verify property ownership
+                        information on the blockchain.
+                    </p>
+
+                </div>
+
+                <article class="panel form-panel">
+
+                    <div class="panel-head">
+
+                        <div class="panel-title">
+                            <i data-lucide="search"></i>
+                            <h3>Search Land Records</h3>
+                        </div>
+
+                    </div>
+
+                    <div class="search-row">
+
+                        <div class="form-group flex-grow">
+
+                            <label for="searchId">
+                                Land ID
+                            </label>
+
+                            <input
+                                id="searchId"
                                 type="text"
                                 placeholder="e.g. LAND003"
+                                autocomplete="off">
+                        </div>
+
+                        <button
+                            id="searchBtn"
+                            type="button"
+                            class="primary-btn search-btn">
+
+                            <i data-lucide="search"></i>
+                            <span>Search Land</span>
+                        </button>
+
+                    </div>
+
+                    <p class="search-helper">
+                        Enter a Land ID and press Enter
+                        or click Search Land.
+                    </p>
+
+                    <div class="result-block">
+
+                        <div class="result-heading">
+
+                            <i data-lucide="map-pinned"></i>
+
+                            <h3>Property Information</h3>
+
+                        </div>
+
+                        <div
+                            id="landResult"
+                            class="property-result"
+                            aria-live="polite">
+
+                            <div class="property-empty">
+
+                                <i data-lucide="search"></i>
+
+                                <p>No land selected.</p>
+
+                                <span>
+                                    Search by Land ID to view
+                                    property details.
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+
+            <!-- =====================================
+                 OWNERSHIP TRANSFER
+            ====================================== -->
+
+            <section id="transfer" class="page">
+
+                <div class="page-header">
+
+                    <span class="section-eyebrow">
+                        OWNERSHIP MANAGEMENT
+                    </span>
+
+                    <h2>Ownership Transfer</h2>
+
+                    <p>
+                        Request the transfer of land ownership
+                    </p>
+
+                </div>
+
+                <article class="panel form-panel">
+
+                    <div class="panel-head">
+
+                        <div class="panel-title">
+                            <i data-lucide="arrow-left-right"></i>
+                            <h3>New Transfer Request</h3>
+                        </div>
+
+                    </div>
+
+                    <div class="form-grid two-col">
+
+                        <div class="form-group">
+
+                            <label for="transferId">
+                                Land ID
+                            </label>
+
+                            <input
+                                id="transferId"
+                                type="text"
+                                placeholder="e.g. LAND003"
+                                autocomplete="off">
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="newOwner">
+                                New Owner Wallet Address
+                            </label>
+
+                            <input
+                                id="newOwner"
+                                type="text"
+                                placeholder="0x..."
                                 autocomplete="off"
-                            >
-
-                            <span class="form-hint">
-                                Use the Land ID associated
-                                with the transfer request.
-                            </span>
-
+                                spellcheck="false">
                         </div>
 
-                        <!-- Approval buttons -->
-                        <div class="approval-actions">
+                    </div>
 
-                            <button
-                                id="approveBtn"
-                                type="button"
-                                class="approval-approve-btn"
-                            >
-                                <i data-lucide="check-circle-2"></i>
+                    <div class="form-footer">
 
-                                <span>
-                                    Approve Transfer
-                                </span>
-                            </button>
+                        <p class="helper-text">
+                            Only the current owner can request
+                            a transfer.
+                        </p>
 
-                            <button
-                                id="rejectBtn"
-                                type="button"
-                                class="approval-reject-btn"
-                            >
-                                <i data-lucide="x-circle"></i>
+                        <button
+                            id="requestBtn"
+                            type="button"
+                            class="primary-btn">
 
-                                <span>
-                                    Reject Transfer
-                                </span>
-                            </button>
-
-                        </div>
-
-                        <!-- Permission note -->
-                        <div class="approval-note">
-
-                            <i data-lucide="lock-keyhole"></i>
+                            <i data-lucide="arrow-left-right"></i>
 
                             <span>
-                                Only an authorized officer can
-                                approve or reject transfer requests.
+                                Submit Transfer Request
                             </span>
+                        </button>
 
+                    </div>
+
+                </article>
+
+            </section>
+
+
+            <!-- =====================================
+                 TRANSFER APPROVAL
+            ====================================== -->
+
+            <section id="approval" class="page">
+
+                <div class="page-header">
+
+                    <span class="section-eyebrow">
+                        AUTHORIZED ACTIONS
+                    </span>
+
+                    <h2>Transfer Approval</h2>
+
+                    <p>
+                        Review and process pending
+                        ownership transfers
+                    </p>
+
+                </div>
+
+                <article class="panel form-panel approval-panel">
+
+                    <div class="panel-head">
+
+                        <div class="panel-title">
+                            <i data-lucide="clipboard-check"></i>
+                            <h3>Officer Review</h3>
                         </div>
 
-                    </article>
+                        <span class="approval-role-tag">
+                            <i data-lucide="shield-check"></i>
+                            Officer Action
+                        </span>
 
-                </section>
+                    </div>
 
-                <!-- =============================
-                     TRANSACTION HISTORY PAGE
-                ============================== -->
+                    <div class="approval-info">
 
-                <section
-                    id="history"
-                    class="page"
-                >
-
-                    <div class="page-header">
-
-                        <h2>Transaction History</h2>
+                        <i data-lucide="info"></i>
 
                         <p>
-                            View historical land ownership records
+                            Enter the Land ID of a pending
+                            transfer request. Approving or
+                            rejecting the request requires
+                            confirmation in MetaMask.
                         </p>
 
                     </div>
 
-                    <article class="panel form-panel">
+                    <div class="form-group">
 
-                        <div class="panel-head">
+                        <label for="approveId">
+                            Land ID
+                        </label>
 
-                            <div class="panel-title">
+                        <input
+                            id="approveId"
+                            type="text"
+                            placeholder="e.g. LAND003"
+                            autocomplete="off">
+
+                        <span class="form-hint">
+                            Use the Land ID associated
+                            with the transfer request.
+                        </span>
+
+                    </div>
+
+                    <div class="approval-actions">
+
+                        <button
+                            id="approveBtn"
+                            type="button"
+                            class="approval-approve-btn">
+
+                            <i data-lucide="check-circle-2"></i>
+                            <span>Approve Transfer</span>
+                        </button>
+
+                        <button
+                            id="rejectBtn"
+                            type="button"
+                            class="approval-reject-btn">
+
+                            <i data-lucide="x-circle"></i>
+                            <span>Reject Transfer</span>
+                        </button>
+
+                    </div>
+
+                    <div class="approval-note">
+
+                        <i data-lucide="lock-keyhole"></i>
+
+                        <span>
+                            Only an authorized officer can
+                            approve or reject transfer requests.
+                        </span>
+
+                    </div>
+
+                </article>
+
+            </section>
+
+
+            <!-- =====================================
+                 TRANSACTION HISTORY
+            ====================================== -->
+
+            <section id="history" class="page">
+
+                <div class="page-header">
+
+                    <span class="section-eyebrow">
+                        BLOCKCHAIN RECORDS
+                    </span>
+
+                    <h2>Transaction History</h2>
+
+                    <p>
+                        View historical land ownership records
+                    </p>
+
+                </div>
+
+                <article class="panel form-panel">
+
+                    <div class="panel-head">
+
+                        <div class="panel-title">
+                            <i data-lucide="history"></i>
+                            <h3>Ownership History</h3>
+                        </div>
+
+                    </div>
+
+                    <div class="search-row">
+
+                        <div class="form-group flex-grow">
+
+                            <label for="historyId">
+                                Land ID
+                            </label>
+
+                            <input
+                                id="historyId"
+                                type="text"
+                                placeholder="e.g. LAND003"
+                                autocomplete="off">
+                        </div>
+
+                        <button
+                            id="historyBtn"
+                            type="button"
+                            class="primary-btn search-btn">
+
+                            <i data-lucide="history"></i>
+                            <span>View History</span>
+                        </button>
+
+                    </div>
+
+                    <div class="result-block">
+
+                        <h3>Ownership Records</h3>
+
+                        <div
+                            id="historyResult"
+                            class="history-result"
+                            aria-live="polite">
+
+                            <div class="history-empty">
 
                                 <i data-lucide="history"></i>
 
-                                <h3>Ownership History</h3>
+                                <p>No history loaded.</p>
+
+                                <span>
+                                    Enter a Land ID to view
+                                    ownership records.
+                                </span>
 
                             </div>
 
                         </div>
 
-                        <!-- Search History -->
-                        <div class="search-row">
+                    </div>
 
-                            <div class="form-group flex-grow">
+                </article>
 
-                                <label for="historyId">
-                                    Land ID
-                                </label>
+            </section>
 
-                                <input
-                                    id="historyId"
-                                    type="text"
-                                    placeholder="e.g. LAND003"
-                                    autocomplete="off"
-                                >
+        </main>
 
-                            </div>
+    </div>
 
-                            <button
-                                id="historyBtn"
-                                type="button"
-                                class="primary-btn search-btn"
-                            >
-                                <i data-lucide="history"></i>
+</div>
 
-                                <span>View History</span>
-                            </button>
 
-                        </div>
+<!-- =====================================
+     TRANSFER CONFIRMATION DIALOG
+====================================== -->
 
-                        <!-- Timeline Result -->
-                        <div class="result-block">
+<dialog
+    id="transferConfirmDialog"
+    class="transfer-confirm-dialog"
+    aria-labelledby="transferConfirmTitle"
+    aria-describedby="transferConfirmDescription">
 
-                            <h3>Ownership Records</h3>
+    <div class="confirm-dialog-content">
 
-                            <div
-                                id="historyResult"
-                                class="history-result"
-                                aria-live="polite"
-                            >
+        <div
+            id="transferConfirmIcon"
+            class="confirm-dialog-icon">
 
-                                <div class="history-empty">
+            <i data-lucide="shield-alert"></i>
+        </div>
 
-                                    <i data-lucide="history"></i>
+        <h3 id="transferConfirmTitle">
+            Confirm Transfer Action
+        </h3>
 
-                                    <p>
-                                        No history loaded.
-                                    </p>
+        <p id="transferConfirmDescription">
+            Are you sure you want to continue?
+        </p>
 
-                                    <span>
-                                        Enter a Land ID to view
-                                        ownership records.
-                                    </span>
+        <div class="confirm-land-row">
 
-                                </div>
+            <span>Land ID</span>
 
-                            </div>
+            <strong id="transferConfirmLandId">—</strong>
 
-                        </div>
+        </div>
 
-                    </article>
+        <div class="confirm-dialog-actions">
 
-                </section>
+            <button
+                id="transferConfirmCancel"
+                type="button"
+                class="confirm-cancel-btn">
 
-            </main>
+                Cancel
+            </button>
+
+            <button
+                id="transferConfirmProceed"
+                type="button"
+                class="confirm-proceed-btn">
+
+                Confirm
+            </button>
 
         </div>
 
     </div>
 
-    <!-- =====================================
-         TRANSFER CONFIRMATION DIALOG
-         Used by approveTransfer/rejectTransfer
-    ====================================== -->
+</dialog>
 
-    <dialog
-        id="transferConfirmDialog"
-        class="transfer-confirm-dialog"
-        aria-labelledby="transferConfirmTitle"
-        aria-describedby="transferConfirmDescription"
-    >
-
-        <div class="confirm-dialog-content">
-
-            <!-- Dialog icon -->
-            <div
-                id="transferConfirmIcon"
-                class="confirm-dialog-icon"
-            >
-                <i data-lucide="shield-alert"></i>
-            </div>
-
-            <!-- Dialog heading -->
-            <h3 id="transferConfirmTitle">
-                Confirm Transfer Action
-            </h3>
-
-            <!-- Dialog description -->
-            <p id="transferConfirmDescription">
-                Are you sure you want to continue?
-            </p>
-
-            <!-- Selected Land ID -->
-            <div class="confirm-land-row">
-
-                <span>Land ID</span>
-
-                <strong id="transferConfirmLandId">
-                    —
-                </strong>
-
-            </div>
-
-            <!-- Dialog actions -->
-            <div class="confirm-dialog-actions">
-
-                <button
-                    id="transferConfirmCancel"
-                    type="button"
-                    class="confirm-cancel-btn"
-                >
-                    Cancel
-                </button>
-
-                <button
-                    id="transferConfirmProceed"
-                    type="button"
-                    class="confirm-proceed-btn"
-                >
-                    Confirm
-                </button>
-
-            </div>
-
-        </div>
-
-    </dialog>
 
 </body>
 </html>

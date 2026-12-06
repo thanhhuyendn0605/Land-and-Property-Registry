@@ -176,6 +176,24 @@ function openPage(pageId) {
             pageTitles[pageId] || "Land & Property Registry";
     }
 
+// Update breadcrumb according to current page
+const breadcrumbNames = {
+    dashboard: "Dashboard",
+    register: "Land Registration",
+    search: "Land Search",
+    transfer: "Ownership Transfer",
+    approval: "Transfer Approval",
+    history: "Transaction History"
+};
+
+const breadcrumb =
+    document.getElementById("breadcrumbCurrent");
+
+if (breadcrumb) {
+    breadcrumb.textContent =
+        breadcrumbNames[pageId] || "Dashboard";
+}
+
     // Hide other pages
 
     // Hide other pages
